@@ -3149,6 +3149,7 @@ markers:
   - {type: punctuation, offset: 10179, content: /, id: KR3k0060_krp_001-bkkpn1592}
   - {type: punctuation, offset: 10183, content: ), id: KR3k0060_krp_001-bkkpn1593}
   - {type: punctuation, offset: 10186, content: (, id: KR3k0060_krp_001-bkkpn1594}
+  - {type: 'voice:problem', offset: 10186, length: 11, id: KR3k0060_bkk_001-bkkvprob1, source: parens, bucket: body, code: expected-close, message: 'expected '')'' after ''('' at offset 10186, got ''('' at offset 10197'}
   - {type: punctuation, offset: 10191, content: /, id: KR3k0060_krp_001-bkkpn1595}
   - {type: 'kr:non-cjk', offset: 10195, content: '[', id: KR3k0060_krp_001-bkkkrnonc2}
   - {type: variant, offset: 10195, length: 4, content: 騣凶鬯匕, WYG: 􅎸}
@@ -17034,4 +17035,4 @@ markers:
 
       ', id: KR3k0060_krp_001-bkkkrnewl1553}
   back: []
-hash: sha256:b431b91e958b28af6e784f65a098bdd049aa07557186f8c192667e9656016e9c
+hash: sha256:3a6a4721429965afb6ab4a90edf65faa3e985006135bc1ca05674e890dc7197c

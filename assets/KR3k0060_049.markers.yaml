@@ -3434,6 +3434,7 @@ markers:
   - {type: substitution, offset: 9387, original: 彫, replacement: 雕, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17778}}
   - {type: punctuation, offset: 9399, content: ), id: KR3k0060_krp_049-bkkpn1581}
   - {type: punctuation, offset: 9402, content: (, id: KR3k0060_krp_049-bkkpn1582}
+  - {type: 'voice:problem', offset: 9402, length: 15, id: KR3k0060_bkk_049-bkkvprob1, source: parens, bucket: body, code: expected-close, message: 'expected '')'' after ''('' at offset 9402, got ''('' at offset 9417'}
   - {type: punctuation, offset: 9408, content: /, id: KR3k0060_krp_049-bkkpn1583}
   - {type: punctuation, offset: 9414, content: ), id: KR3k0060_krp_049-bkkpn1584}
   - {type: 'kr:newline', offset: 9414, content: '
@@ -4077,4 +4078,4 @@ markers:
 
       ', id: KR3k0060_krp_049-bkkkrnewl388}
   back: []
-hash: sha256:9a6364be94c25cf9208702580dcf8823569d59ad8827e9e72346608b61b69e38
+hash: sha256:69bedd2eb888b597493d460fdd242a5477eca325105b5dbeb022a5e8196543dd

@@ -2057,6 +2057,7 @@ markers:
   - {type: line-break, offset: 5540, content: '', id: KR3k0060_WYG_040-12b04}
   - {type: indent, offset: 5540, content: 　, id: KR3k0060_krp_040-bkkind189}
   - {type: punctuation, offset: 5544, content: (, id: KR3k0060_krp_040-bkkpn895}
+  - {type: 'voice:problem', offset: 5544, length: 6, id: KR3k0060_bkk_040-bkkvprob1, source: parens, bucket: body, code: expected-close, message: 'expected '')'' after ''('' at offset 5544, got ''('' at offset 5550'}
   - {type: 'kr:non-cjk', offset: 5548, content: '[', id: KR3k0060_krp_040-bkkkrnonc1}
   - {type: variant, offset: 5548, length: 4, content: 騣凶鬯匕, WYG: 􅎸}
   - {type: 'kr:non-cjk', offset: 5549, content: '-', id: KR3k0060_krp_040-bkkkrnonc2}
@@ -2519,4 +2520,4 @@ markers:
 
       ', id: KR3k0060_krp_040-bkkkrnewl261}
   back: []
-hash: sha256:21d9ff6125d722fa31929be7b99befcb97bc9fb9c9ee45a0c97ebf95186293eb
+hash: sha256:10899ecaacccd14d170f27c5bf288c135a34e5412680fc348180bffb6d55f08c
